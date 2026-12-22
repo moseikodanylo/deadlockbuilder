@@ -1,7 +1,7 @@
 ЛІЦЕНЗІЙНА УГОДА КОРИСТУВАЧА
 Deadlock: калькулятор збірок (DL Builds)
 
-Версія 1.0 від 22 грудня 2026 року
+Версія 1.1 від 22 грудня 2026 року
 © 2026 a3ano. Усі права захищено.
 
 Це угода між вами та автором застосунку (a3ano). Встановлюючи або
@@ -33,8 +33,10 @@ Deadlock: калькулятор збірок (DL Builds)
       технічний захист або обмеження доступу;
    д) прибирати чи змінювати ім'я автора, назву або цю угоду;
    е) видавати Застосунок або його частини за власну роботу.
-   Ці заборони не діють там, де закон прямо дозволяє таку дію незалежно
-   від згоди автора.
+   Ці заборони не діють там, де закон вашої країни прямо дозволяє таку
+   дію незалежно від згоди автора. Наприклад, право Європейського Союзу
+   в окремих випадках дозволяє вивчати роботу програми або декомпілювати
+   її заради сумісності.
 
 4. ВИХІДНИЙ КОД
    Застосунок не є програмою з відкритим кодом. Якщо код можна побачити
@@ -74,16 +76,30 @@ Deadlock: калькулятор збірок (DL Builds)
 10. ПРИПИНЕННЯ
     Якщо ви порушуєте угоду, дозвіл припиняється одразу. Ви маєте
     припинити користуватися Застосунком і видалити всі його копії.
-    Розділи 3–6, 8 і 9 діють і після цього.
+    Розділи 3–6, 8, 9 і 12 діють і після цього.
 
 11. ЗМІНИ
     Автор може змінити угоду для нових версій Застосунку. Нова редакція
     діє з дати, вказаної на її початку.
 
 12. ПРАВО І МОВА
-    До угоди застосовується право України. Це не позбавляє вас захисту,
-    який обов'язково надає закон країни вашого проживання. Якщо
-    український та англійський тексти різняться, діє український.
+    а) Угода діє в усіх країнах, де користуються Застосунком. Він
+       охороняється авторським правом України, правом Європейського Союзу
+       і держав-членів та міжнародними договорами про авторське право,
+       зокрема Бернською конвенцією.
+    б) Саму угоду тлумачать за правом України. Якщо обов'язкові норми
+       іншої країни мають перевагу, застосовуються вони.
+    в) Якщо ви споживач і живете в Європейському Союзі, Європейській
+       економічній зоні, Великій Британії, Швейцарії або іншій країні,
+       ви зберігаєте всі права, які закон вашої країни надає споживачам
+       обов'язково, зокрема право звернутися до суду за місцем свого
+       проживання. Розділи 8, 9 і 11 цих прав не обмежують.
+    г) Автор може захищати свої права в суді й через хостинг-провайдерів
+       та платформи в країні, де сталося порушення, за її законом.
+    ґ) Якщо якусь частину угоди визнають недійсною в певній країні,
+       решта угоди продовжує діяти.
+    д) Якщо український та англійський тексти різняться, діє український,
+       крім випадків, коли закон вашої країни вимагає іншого.
 
 13. ЗВ'ЯЗОК
     Щоб отримати дозвіл або повідомити про порушення, зверніться до автора
@@ -96,7 +112,7 @@ Deadlock: калькулятор збірок (DL Builds)
 END USER LICENSE AGREEMENT
 Deadlock: build calculator (DL Builds)
 
-Version 1.0, 22 December 2026
+Version 1.1, 22 December 2026
 © 2026 a3ano. All rights reserved.
 
 This is an agreement between you and the author of the app (a3ano). By
@@ -128,8 +144,10 @@ use the app.
       technical protection or access restrictions;
    f) removing or changing the author's name, the title or this agreement;
    g) presenting the App or its parts as your own work.
-   These restrictions do not apply where the law expressly permits an
-   action regardless of the author's consent.
+   These restrictions do not apply where the law of your country expressly
+   permits an action regardless of the author's consent. For example,
+   European Union law in certain cases allows studying how a program works
+   or decompiling it for interoperability.
 
 4. SOURCE CODE
    The App is not open-source software. Being able to see the code in a
@@ -168,18 +186,33 @@ use the app.
 
 10. TERMINATION
     If you break this agreement, the permission ends immediately. You must
-    stop using the App and delete all copies of it. Sections 3-6, 8 and 9
-    remain in force after that.
+    stop using the App and delete all copies of it. Sections 3-6, 8, 9 and
+    12 remain in force after that.
 
 11. CHANGES
     The author may change this agreement for new versions of the App. A new
     edition applies from the date stated at its beginning.
 
 12. LAW AND LANGUAGE
-    This agreement is governed by the law of Ukraine. This does not deprive
-    you of the mandatory protection given by the law of your country of
-    residence. If the Ukrainian and English texts differ, the Ukrainian
-    text prevails.
+    a) This agreement applies in every country where the App is used. The
+       App is protected by the copyright law of Ukraine, by the law of the
+       European Union and its member states, and by international copyright
+       treaties, including the Berne Convention.
+    b) The agreement itself is interpreted under the law of Ukraine. Where
+       mandatory rules of another country take precedence, those rules
+       apply.
+    c) If you are a consumer living in the European Union, the European
+       Economic Area, the United Kingdom, Switzerland or another country,
+       you keep all rights that the law of your country grants consumers on
+       a mandatory basis, including the right to go to a court where you
+       live. Sections 8, 9 and 11 do not limit these rights.
+    d) The author may protect their rights in court, and through hosting
+       providers and platforms, in the country where the violation took
+       place and under its law.
+    e) If any part of this agreement is found invalid in a particular
+       country, the rest remains in force.
+    f) If the Ukrainian and English texts differ, the Ukrainian text
+       prevails, unless the law of your country requires otherwise.
 
 13. CONTACT
     To request permission or report a violation, contact the author through
