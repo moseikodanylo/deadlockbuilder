@@ -1,0 +1,186 @@
+ЛІЦЕНЗІЙНА УГОДА КОРИСТУВАЧА
+Deadlock: калькулятор збірок (DL Builds)
+
+Версія 1.0 від 22 грудня 2026 року
+© 2026 a3ano. Усі права захищено.
+
+Це угода між вами та автором застосунку (a3ano). Встановлюючи або
+використовуючи застосунок, ви погоджуєтеся з нею. Якщо не згодні,
+не використовуйте його.
+
+1. ЩО ОХОПЛЮЄ УГОДА
+   «Застосунок» означає сайт, версію для телефона, усі файли, з яких вони
+   складаються, вихідний код, тексти, розрахунки, оформлення та оновлення.
+
+2. ЩО ДОЗВОЛЕНО
+   Автор дає вам безоплатний, невиключний дозвіл, який не можна передати
+   іншій особі й який автор може відкликати. Ви можете:
+   а) користуватися Застосунком особисто і некомерційно;
+   б) встановлювати його на свої пристрої з офіційного сайту;
+   в) ділитися посиланням на офіційний сайт;
+   г) показувати Застосунок на знімках екрана, у відео та трансляціях,
+      якщо вказуєте його назву й не видаєте за свій.
+
+3. ЩО ЗАБОРОНЕНО БЕЗ ПИСЬМОВОГО ДОЗВОЛУ АВТОРА
+   а) використовувати Застосунок або його частини з комерційною метою:
+      продавати, здавати в оренду, брати плату за доступ, додавати рекламу;
+   б) копіювати, публікувати чи поширювати файли Застосунку або його
+      вихідний код, зокрема викладати їх на інших сайтах;
+   в) змінювати Застосунок або створювати на його основі інші продукти;
+   г) використовувати вихідний код, тексти чи оформлення, повністю або
+      частково, у власних проєктах;
+   ґ) декомпілювати, розбирати чи відновлювати код, а також обходити
+      технічний захист або обмеження доступу;
+   д) прибирати чи змінювати ім'я автора, назву або цю угоду;
+   е) видавати Застосунок або його частини за власну роботу.
+   Ці заборони не діють там, де закон прямо дозволяє таку дію незалежно
+   від згоди автора.
+
+4. ВИХІДНИЙ КОД
+   Застосунок не є програмою з відкритим кодом. Якщо код можна побачити
+   в браузері чи в репозиторії, це не дає права ним користуватися. Умови
+   платформи, на якій розміщено репозиторій (наприклад, GitHub), можуть
+   дозволяти перегляд і копію всередині самої платформи. Жодних інших
+   прав це не надає.
+
+5. ПРАВА
+   Усі права на Застосунок, не надані цією угодою прямо, залишаються
+   за автором.
+
+6. МАТЕРІАЛИ ІНШИХ ОСІБ
+   Deadlock, Steam, назви й зображення героїв, предметів і рангів належать
+   Valve Corporation. Застосунок неофіційний: Valve його не створювала,
+   не підтримує і не схвалює. Дані й матеріали з інших джерел належать
+   їхнім власникам і використовуються на їхніх умовах. Ця угода не надає
+   вам прав на них.
+
+7. ДАНІ КОРИСТУВАЧА
+   Профіль, білди, друзі та налаштування зберігаються у вашому браузері.
+   Автор їх не отримує. Коли ви шукаєте гравця або завантажуєте статистику,
+   запит іде до стороннього сервісу deadlock-api.com, який працює за
+   власними правилами.
+
+8. БЕЗ ГАРАНТІЙ
+   Застосунок надається «як є». Розрахунки є оцінкою, вони можуть містити
+   помилки або застаріти після оновлення гри. Автор не гарантує, що
+   Застосунок працюватиме безперервно, без помилок чи завжди.
+
+9. ВІДПОВІДАЛЬНІСТЬ
+   У межах, дозволених законом, автор не відповідає за збитки, пов'язані
+   з використанням Застосунку або неможливістю ним користуватися, зокрема
+   за втрату даних. Ця умова не обмежує відповідальність, яку закон
+   обмежувати забороняє.
+
+10. ПРИПИНЕННЯ
+    Якщо ви порушуєте угоду, дозвіл припиняється одразу. Ви маєте
+    припинити користуватися Застосунком і видалити всі його копії.
+    Розділи 3–6, 8 і 9 діють і після цього.
+
+11. ЗМІНИ
+    Автор може змінити угоду для нових версій Застосунку. Нова редакція
+    діє з дати, вказаної на її початку.
+
+12. ПРАВО І МОВА
+    До угоди застосовується право України. Це не позбавляє вас захисту,
+    який обов'язково надає закон країни вашого проживання. Якщо
+    український та англійський тексти різняться, діє український.
+
+13. ЗВ'ЯЗОК
+    Щоб отримати дозвіл або повідомити про порушення, зверніться до автора
+    через сторінку проєкту, де розміщено Застосунок.
+
+
+======================================================================
+
+
+END USER LICENSE AGREEMENT
+Deadlock: build calculator (DL Builds)
+
+Version 1.0, 22 December 2026
+© 2026 a3ano. All rights reserved.
+
+This is an agreement between you and the author of the app (a3ano). By
+installing or using the app, you accept it. If you do not agree, do not
+use the app.
+
+1. WHAT THIS COVERS
+   "App" means the website, the phone version, all files they consist of,
+   the source code, texts, calculations, design and updates.
+
+2. WHAT IS ALLOWED
+   The author grants you a free, non-exclusive, non-transferable and
+   revocable permission. You may:
+   a) use the App personally and non-commercially;
+   b) install it on your devices from the official website;
+   c) share a link to the official website;
+   d) show the App in screenshots, videos and streams, provided that you
+      name it and do not present it as your own.
+
+3. WHAT IS NOT ALLOWED WITHOUT THE AUTHOR'S WRITTEN PERMISSION
+   a) using the App or its parts commercially: selling, renting, charging
+      for access or adding advertising;
+   b) copying, publishing or distributing the App's files or source code,
+      including hosting them on other websites;
+   c) modifying the App or creating other products based on it;
+   d) using the source code, texts or design, in whole or in part, in your
+      own projects;
+   e) decompiling, disassembling or reconstructing the code, or bypassing
+      technical protection or access restrictions;
+   f) removing or changing the author's name, the title or this agreement;
+   g) presenting the App or its parts as your own work.
+   These restrictions do not apply where the law expressly permits an
+   action regardless of the author's consent.
+
+4. SOURCE CODE
+   The App is not open-source software. Being able to see the code in a
+   browser or a repository gives no right to use it. The terms of the
+   platform hosting the repository (for example, GitHub) may allow viewing
+   and copying within that platform itself. No other rights follow from
+   this.
+
+5. RIGHTS
+   All rights to the App not expressly granted here remain with the author.
+
+6. THIRD-PARTY MATERIALS
+   Deadlock, Steam and the names and images of heroes, items and ranks
+   belong to Valve Corporation. The App is unofficial: Valve did not create
+   it and does not support or endorse it. Data and materials from other
+   sources belong to their owners and are used under their terms. This
+   agreement gives you no rights to them.
+
+7. USER DATA
+   Your profile, builds, friends and settings are stored in your browser.
+   The author does not receive them. When you search for a player or load
+   statistics, the request goes to the third-party service
+   deadlock-api.com, which has its own rules.
+
+8. NO WARRANTY
+   The App is provided "as is". Calculations are estimates; they may
+   contain errors or become outdated after a game update. The author does
+   not guarantee that the App will work without interruption, without
+   errors or indefinitely.
+
+9. LIABILITY
+   To the extent permitted by law, the author is not liable for damages
+   arising from the use of the App or the inability to use it, including
+   loss of data. This does not limit liability that cannot be limited by
+   law.
+
+10. TERMINATION
+    If you break this agreement, the permission ends immediately. You must
+    stop using the App and delete all copies of it. Sections 3-6, 8 and 9
+    remain in force after that.
+
+11. CHANGES
+    The author may change this agreement for new versions of the App. A new
+    edition applies from the date stated at its beginning.
+
+12. LAW AND LANGUAGE
+    This agreement is governed by the law of Ukraine. This does not deprive
+    you of the mandatory protection given by the law of your country of
+    residence. If the Ukrainian and English texts differ, the Ukrainian
+    text prevails.
+
+13. CONTACT
+    To request permission or report a violation, contact the author through
+    the project page where the App is hosted.
